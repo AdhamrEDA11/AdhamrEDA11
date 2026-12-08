@@ -42,21 +42,21 @@ Seven end-to-end projects, each one from raw files to a governed model and a rep
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://adham-reda77.vercel.app/projects/agritech-egypt-agriculture-2000-2024"><img src="assets/shots/agritech.png" alt="AgriTech — Egypt's agriculture, 2000-2024 dashboard" width="100%"></a>
+      <a href="https://adham-reda77.vercel.app/projects/agritech-egypt-agriculture-2000-2024"><img src="https://adham-reda77.vercel.app/images/agritech-gallery/overview.png" alt="AgriTech — Egypt's agriculture, 2000-2024 dashboard" width="100%"></a>
       <sub><b>AgriTech — Egypt's agriculture, 2000–2024</b><br/>235K rows from FAOSTAT, the World Bank and NASA · 9-table star schema · production up 51.8%</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://adham-reda77.vercel.app/projects/blinkit-business-analytics-dashboard"><img src="assets/shots/blinkit.png" alt="Blinkit business analytics dashboard" width="100%"></a>
+      <a href="https://adham-reda77.vercel.app/projects/blinkit-business-analytics-dashboard"><img src="https://adham-reda77.vercel.app/images/blinkit-gallery/overview.png" alt="Blinkit business analytics dashboard" width="100%"></a>
       <sub><b>Blinkit business analytics</b><br/>250K rows · 12 SQL Server tables · 50K orders · $232M of revenue modelled</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://adham-reda77.vercel.app/projects/sales-analytics-dashboard-end-to-end"><img src="assets/shots/sales.png" alt="Sales analytics end-to-end dashboard" width="100%"></a>
+      <a href="https://adham-reda77.vercel.app/projects/sales-analytics-dashboard-end-to-end"><img src="https://adham-reda77.vercel.app/images/salesdepi/overview.png" alt="Sales analytics end-to-end dashboard" width="100%"></a>
       <sub><b>Sales analytics, end to end</b><br/>Star schema · 25+ DAX measures · $30.09M tracked across 1,465 orders</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://adham-reda77.vercel.app/projects/services-branch-analysis"><img src="assets/shots/services.png" alt="Services branch analysis dashboard" width="100%"></a>
+      <a href="https://adham-reda77.vercel.app/projects/services-branch-analysis"><img src="https://adham-reda77.vercel.app/images/services-branch-dashboard.png" alt="Services branch analysis dashboard" width="100%"></a>
       <sub><b>Services branch analysis</b><br/>SQL Server and Power BI relational model · $195.3M of revenue across 4 regions</sub>
     </td>
   </tr>
