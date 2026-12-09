@@ -21,6 +21,35 @@ SQL Server · T-SQL · Python · Power BI · DAX | Mansoura, Egypt · open to da
 
 **Team project:** the DEPI final project, a UK train-rides analysis, was built by a team rather than alone. The code lives on a teammate's repository, not here, so this profile does not link it as my own work.
 
+## Every project
+
+**Data engineering and pipelines**
+
+- [**skills-gap-courses-vs-jobs**](https://github.com/AdhamrEDA11/skills-gap-courses-vs-jobs) · What the job market asks for against what free courses teach: a daily pipeline into a SQL Server warehouse, 12 marts, and a site that checks itself before it publishes. `Python · SQL Server · T-SQL · GitHub Actions`
+- [**superstore-python-sales-pipeline**](https://github.com/AdhamrEDA11/superstore-python-sales-pipeline) · An object-oriented Python pipeline over 9,994 retail records: cleaning, feature engineering, analysis and a twelve-page case study. `Python · pandas · Jupyter`
+
+**SQL Server warehouses**
+
+- [**central-superstore-sql-warehouse**](https://github.com/AdhamrEDA11/central-superstore-sql-warehouse) · A star schema built from a flat Superstore extract: staging, five dimensions, a generated calendar, four indexes, and a KPI layer of views and procedures. `T-SQL · SQL Server`
+
+**Power BI and Excel reports**
+
+- [**sales-analytics-powerbi-dashboard**](https://github.com/AdhamrEDA11/sales-analytics-powerbi-dashboard) · Five pages over 1,465 orders and $30M of sales: star schema, 19 DAX measures, a dark executive theme, and the twelve-page written case study. `Power BI · DAX · Excel`
+- [**blinkit-quick-commerce-analytics**](https://github.com/AdhamrEDA11/blinkit-quick-commerce-analytics) · Seven pages over 50,000 grocery orders: SQL Server star schema, the data model, and a written case study. `Power BI · T-SQL`
+- [**agritech-egypt-agriculture**](https://github.com/AdhamrEDA11/agritech-egypt-agriculture) · Egypt's agriculture from 2000 to 2024, built on FAOSTAT, World Bank and NASA data, and a public page that answers what moved and by how much. `Power BI · DAX · Python`
+- [**services-branch-revenue-dashboard**](https://github.com/AdhamrEDA11/services-branch-revenue-dashboard) · A two-table SQL Server model and a one-page report over 195.32M of branch revenue, plus the review that found six defects in the source report. `Power BI · DAX · T-SQL`
+- [**space-tourism-bookings**](https://github.com/AdhamrEDA11/space-tourism-bookings) · A Streamlit cleaning pipeline over a 10,180-row booking extract, then a one-page Power BI overview built on the 9,020 rows it produced. `Python · Streamlit · Power BI`
+- [**car-inventory-sales-dashboard**](https://github.com/AdhamrEDA11/car-inventory-sales-dashboard) · An Excel workbook over 1,000 vehicle records: six sheets, 1,788 formulas, a PivotTable and 36 charts, with the 50-page analysis behind them. `Excel · PivotTable`
+
+**Applications**
+
+- [**crm-pro**](https://github.com/AdhamrEDA11/crm-pro) · A multi-business CRM on Firebase: gym, restaurant and teacher modules over one shared core, Arabic and English, and the live app in the repository. `JavaScript · Firebase · Firestore`
+- [**patient-tracker**](https://github.com/AdhamrEDA11/patient-tracker) · The defence guide for an Android clinic app: 18 diagrams, 14 use cases, 11 design decisions and a 163-question bank across 102 pages. `Android · documentation`
+
+**This site**
+
+- [**portfolio**](https://github.com/AdhamrEDA11/portfolio) · The portfolio and case-study site: seven end-to-end BI projects, each with its full write-up. `Next.js · TypeScript`
+
 Open to data analyst work and freelance dashboard builds.
 
 ## What I build
