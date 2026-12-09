@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="26" viewBox="0 0 86 26" role="img" aria-label="Khamsat">
+  <rect x="0.5" y="0.5" width="85" height="25" rx="13" fill="#f2f4f6" stroke="#d0d7de"/>
+  <circle cx="14.5" cy="13.0" r="3.5" fill="#2f7d4f"/>
+  <text x="25.0" y="17.2" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#24292f">Khamsat</text>
+</svg>

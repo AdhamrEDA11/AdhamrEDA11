@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="389" height="38" viewBox="0 0 389 38" role="img" aria-label="24,261 job postings as of 9 December 2026, 181 skills tracked, 14 role families">
+<rect x="0.5" y="0.5" width="388" height="37" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="14.0" y="17.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">24,261</text>
+<text x="14.0" y="30.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#6e7781">job postings, 9 Dec 2026</text>
+<line x1="166.3" y1="8" x2="166.3" y2="30" stroke="#d0d7de"/>
+<text x="181.3" y="17.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">181</text>
+<text x="181.3" y="30.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#6e7781">skills tracked</text>
+<line x1="276.5" y1="8" x2="276.5" y2="30" stroke="#d0d7de"/>
+<text x="291.5" y="17.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">14</text>
+<text x="291.5" y="30.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#6e7781">role families</text>
+</svg>

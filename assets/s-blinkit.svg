@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="321" height="38" viewBox="0 0 321 38" role="img" aria-label="12 SQL Server tables, 50K orders, 232M revenue modelled">
+<rect x="0.5" y="0.5" width="320" height="37" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="14.0" y="17.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">12</text>
+<text x="14.0" y="30.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#6e7781">SQL Server tables</text>
+<line x1="126.3" y1="8" x2="126.3" y2="30" stroke="#d0d7de"/>
+<text x="141.3" y="17.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">50K</text>
+<text x="141.3" y="30.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#6e7781">orders</text>
+<line x1="190.6" y1="8" x2="190.6" y2="30" stroke="#d0d7de"/>
+<text x="205.6" y="17.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">232M</text>
+<text x="205.6" y="30.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" fill="#6e7781">revenue modelled</text>
+</svg>
