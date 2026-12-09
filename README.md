@@ -19,7 +19,7 @@ SQL Server · T-SQL · Python · Power BI · DAX | Mansoura, Egypt · open to da
 
 **Also:** [Space tourism bookings](https://adham-reda77.vercel.app/projects/space-tourism-booking-dashboard) (9.02K bookings cleaned in Streamlit, then modelled in Power BI) · [Superstore sales analysis](https://github.com/AdhamrEDA11/superstore-python-sales-pipeline) (an object-oriented Python pipeline over 9,994 records) · [Central Superstore warehouse](https://github.com/AdhamrEDA11/central-superstore-sql-warehouse) (star schema, KPI views and stored procedures in SQL Server).
 
-**Team project: UK Train Rides**, the DEPI final project. Ride data cleaned into a SQL Server star schema, Python pulling station coordinates and daily weather from the Open-Meteo API, and a Power BI report on top. [Repository](https://github.com/Youseff-Elgabry/UK_Train_Rides_Project).
+**Team project:** the DEPI final project, a UK train-rides analysis, was built by a team rather than alone. The code lives on a teammate's repository, not here, so this profile does not link it as my own work.
 
 Open to data analyst work and freelance dashboard builds.
 
