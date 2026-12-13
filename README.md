@@ -5,7 +5,7 @@
 <h3 align="center">I build the pipeline, the model, and the dashboard on top of it.</h3>
 
 <p align="center">
-  <img src="assets/stack.svg" width="793" alt="SQL Server, T-SQL, Python, pandas, Power BI, DAX, Excel, GitHub Actions">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack.svg" width="705" alt="SQL Server, T-SQL, Python, pandas, Power BI, DAX, Excel, GitHub Actions"></picture>
 </p>
 
 ## About Me
@@ -23,18 +23,18 @@
 }
 ```
 
-### Freelance platforms
+<h3 align="center">Freelance platforms</h3>
 
-<p>
+<p align="center">
   <a href="https://khamsat.com/user/adham_reda77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-khamsat-dark.svg"><img src="assets/f-khamsat.svg" height="34" alt="Khamsat"></picture></a>
   <a href="https://mostaql.com/u/Adham_re77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-mostaql-dark.svg"><img src="assets/f-mostaql.svg" height="34" alt="Mostaql"></picture></a>
   <a href="https://kafiil.com/u/adham_reda3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-kafiil-dark.svg"><img src="assets/f-kafiil.svg" height="34" alt="Kafiil"></picture></a>
   <a href="https://nafezly.com/u/adham_reda77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-nafezly-dark.svg"><img src="assets/f-nafezly.svg" height="34" alt="Nafezly"></picture></a>
 </p>
 
-### Find me
+<h3 align="center">Find me</h3>
 
-<p>
+<p align="center">
   <a href="https://adham-reda77.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-portfolio-dark.svg"><img src="assets/f-portfolio.svg" height="34" alt="Portfolio"></picture></a>
   <a href="https://www.linkedin.com/in/adham-reda77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-linkedin-dark.svg"><img src="assets/f-linkedin.svg" height="34" alt="LinkedIn"></picture></a>
   <a href="https://github.com/AdhamrEDA11"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-github-dark.svg"><img src="assets/f-github.svg" height="34" alt="GitHub"></picture></a>
