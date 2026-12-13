@@ -36,6 +36,7 @@
   <a href="https://khamsat.com/user/adham_reda77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-khamsat-dark.svg"><img src="assets/f-khamsat.svg" height="34" alt="Khamsat"></picture></a>
   <a href="https://mostaql.com/u/Adham_re77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-mostaql-dark.svg"><img src="assets/f-mostaql.svg" height="34" alt="Mostaql"></picture></a>
   <a href="https://kafiil.com/u/adham_reda3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-kafiil-dark.svg"><img src="assets/f-kafiil.svg" height="34" alt="Kafiil"></picture></a>
+  <a href="https://nafezly.com/u/adham_reda77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-nafezly-dark.svg"><img src="assets/f-nafezly.svg" height="34" alt="Nafezly"></picture></a>
 </p>
 
 <h3 align="center">Find me</h3>
