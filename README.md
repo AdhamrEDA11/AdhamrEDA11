@@ -57,7 +57,7 @@
 
 **Also:** [Space tourism bookings](https://github.com/AdhamrEDA11/space-tourism-bookings) (9.02K bookings cleaned in Streamlit, then modelled in Power BI) · [Superstore sales analysis](https://github.com/AdhamrEDA11/superstore-python-sales-pipeline) (an object-oriented Python pipeline over 9,994 records) · [Central Superstore warehouse](https://github.com/AdhamrEDA11/central-superstore-sql-warehouse) (star schema, KPI views and stored procedures in SQL Server).
 
-**Team project:** a UK train-rides analysis was built by a team rather than alone. The code lives on a teammate's repository, not here, so this profile does not link it as my own work.
+**Team project:** the DEPI final project, a UK train-rides analysis, was built by a team rather than alone. The code lives on a teammate's repository, not here, so this profile does not link it as my own work.
 
 ## Every project
 
