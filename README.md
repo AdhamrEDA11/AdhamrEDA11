@@ -1,14 +1,44 @@
-<img src="assets/hero.png" alt="Adham Reda, Data Analyst">
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Adham Reda, data analyst: SQL Server, Power BI, Python, DAX">
+</p>
 
-### I build the pipeline, the model, and the dashboard on top of it.
+<h3 align="center">I build the pipeline, the model, and the dashboard on top of it.</h3>
 
-SQL Server · T-SQL · Python · Power BI · DAX | Mansoura, Egypt · open to data analyst work
+<p align="center">
+  <img src="assets/stack.svg" width="793" alt="SQL Server, T-SQL, Python, pandas, Power BI, DAX, Excel, GitHub Actions">
+</p>
 
-[Portfolio](https://adham-reda77.vercel.app) · [LinkedIn](https://www.linkedin.com/in/adham-reda77)
+## About Me
 
-**Freelance profiles**
+```json
+{
+  "whoami":   "adham@analyst",
+  "name":     "Adham Reda",
+  "role":     "Data Analyst",
+  "location": "Mansoura, Egypt",
+  "focus":    "SQL Server models, Power BI reports, and the automation around them",
+  "stack":    ["SQL Server", "T-SQL", "Python", "pandas", "Power BI", "DAX", "Excel"],
+  "now":      "shipping the Skills Gap pipeline daily; next is the Power BI model on it",
+  "open_to":  "data analyst work and freelance dashboard builds"
+}
+```
 
-[<picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-khamsat-dark.svg"><img src="assets/p-khamsat.svg" height="26" alt="Khamsat"></picture>](https://khamsat.com/user/adham_reda77) [<picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-mostaql-dark.svg"><img src="assets/p-mostaql.svg" height="26" alt="Mostaql"></picture>](https://mostaql.com/u/Adham_re77) [<picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-kafiil-dark.svg"><img src="assets/p-kafiil.svg" height="26" alt="Kafiil"></picture>](https://kafiil.com/u/adham_reda3) [<picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-nafezly-dark.svg"><img src="assets/p-nafezly.svg" height="26" alt="Nafezly"></picture>](https://nafezly.com/u/adham_reda77)
+### Freelance platforms
+
+<p>
+  <a href="https://khamsat.com/user/adham_reda77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-khamsat-dark.svg"><img src="assets/f-khamsat.svg" height="34" alt="Khamsat"></picture></a>
+  <a href="https://mostaql.com/u/Adham_re77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-mostaql-dark.svg"><img src="assets/f-mostaql.svg" height="34" alt="Mostaql"></picture></a>
+  <a href="https://kafiil.com/u/adham_reda3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-kafiil-dark.svg"><img src="assets/f-kafiil.svg" height="34" alt="Kafiil"></picture></a>
+  <a href="https://nafezly.com/u/adham_reda77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-nafezly-dark.svg"><img src="assets/f-nafezly.svg" height="34" alt="Nafezly"></picture></a>
+</p>
+
+### Find me
+
+<p>
+  <a href="https://adham-reda77.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-portfolio-dark.svg"><img src="assets/f-portfolio.svg" height="34" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/adham-reda77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-linkedin-dark.svg"><img src="assets/f-linkedin.svg" height="34" alt="LinkedIn"></picture></a>
+  <a href="https://github.com/AdhamrEDA11"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-github-dark.svg"><img src="assets/f-github.svg" height="34" alt="GitHub"></picture></a>
+</p>
 
 | Selected work |
 | --- |
@@ -59,35 +89,3 @@ Open to data analyst work and freelance dashboard builds.
 **Reporting** · Power BI, DAX, Excel. Reports a manager can read once and decide with.
 
 **Automation** · GitHub Actions, Python, Jupyter, Streamlit. A pipeline that runs on a schedule and checks itself before it publishes.
-
-## About Me
-
-```
-┌──[adham@analyst]─[~]
-└─$ cat about.txt
-
-name     : Adham Reda
-role     : Data Analyst
-location : Mansoura, Egypt
-focus    : SQL Server models,
-           Power BI reports, and the
-           automation around them
-stack    : SQL Server, T-SQL,
-           Python, pandas, Power BI,
-           DAX, Excel, Streamlit,
-           GitHub Actions
-now      : shipping the Skills Gap
-           pipeline daily; next is
-           the Power BI model on it
-open_to  : data analyst work and
-           freelance dashboard builds
-
-mission: >
-  I build the pipeline, the model,
-  and the dashboard on top of it.
-  Raw files in, a warehouse you can
-  query, a report someone can
-  decide with. The Skills Gap build
-  runs itself daily and refuses to
-  publish when a quality check fails.
-```

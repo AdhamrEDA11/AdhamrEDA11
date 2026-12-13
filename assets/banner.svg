@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Adham Reda, data analyst: SQL Server, Power BI, Python, DAX">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05080f"/>
+      <stop offset="0.55" stop-color="#07101d"/>
+      <stop offset="1" stop-color="#0a1a30"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="topbar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="0.45" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1f6feb" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#1f6feb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="0.6" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#122741" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="340" fill="url(#bg)"/>
+  <rect width="1280" height="340" fill="url(#grid)" opacity="0.45"/>
+  <circle cx="1030" cy="30" r="430" fill="url(#glow1)"/>
+  <circle cx="120" cy="350" r="330" fill="url(#glow2)"/>
+  <rect width="1280" height="3" fill="url(#topbar)"/>
+
+  <rect x="72" y="62" width="178" height="32" rx="16" fill="#0a1728" stroke="#1d3a63"/>
+  <circle cx="93" cy="78" r="3.5" fill="#22d3ee"/>
+  <text x="106" y="82.6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" letter-spacing="2.6" fill="#8ab4ff">DATA ANALYST</text>
+
+  <text x="70" y="180" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="-2.2" fill="#f2f7ff">Adham Reda</text>
+  <rect x="74" y="202" width="96" height="5" rx="2.5" fill="url(#rule)"/>
+
+  <text x="72" y="252" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="23" letter-spacing="0.3" fill="#9fb4d1">SQL Server &#183; Power BI &#183; Python &#183; DAX</text>
+  <text x="72" y="288" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="17.5" fill="#63789a">Raw files in. A warehouse you can query. A report someone can decide with.</text>
+
+  <rect x="800" y="66" width="408" height="208" rx="18" fill="#0a1526" fill-opacity="0.86" stroke="#1c3358"/>
+  <circle cx="824" cy="88" r="4" fill="#1e3a63"/>
+  <circle cx="840" cy="88" r="4" fill="#1e3a63"/>
+  <circle cx="856" cy="88" r="4" fill="#1e3a63"/>
+  <rect x="1046" y="83" width="138" height="10" rx="5" fill="#132741"/>
+
+  <rect x="824" y="106" width="112" height="44" rx="9" fill="#08111f" stroke="#17304f"/>
+  <rect x="838" y="119" width="44" height="5" rx="2.5" fill="#1e3a63"/>
+  <rect x="838" y="132" width="66" height="9" rx="4.5" fill="#2f6feb"/>
+  <rect x="948" y="106" width="112" height="44" rx="9" fill="#08111f" stroke="#17304f"/>
+  <rect x="962" y="119" width="34" height="5" rx="2.5" fill="#1e3a63"/>
+  <rect x="962" y="132" width="74" height="9" rx="4.5" fill="#2f6feb" fill-opacity="0.8"/>
+  <rect x="1072" y="106" width="112" height="44" rx="9" fill="#08111f" stroke="#17304f"/>
+  <rect x="1086" y="119" width="52" height="5" rx="2.5" fill="#1e3a63"/>
+  <rect x="1086" y="132" width="58" height="9" rx="4.5" fill="#22d3ee" fill-opacity="0.85"/>
+
+  <line x1="824" y1="196" x2="1184" y2="196" stroke="#122741" stroke-width="1" stroke-dasharray="4 8"/>
+  <line x1="824" y1="222" x2="1184" y2="222" stroke="#122741" stroke-width="1" stroke-dasharray="4 8"/>
+  <path d="M824 236 L860 220 L896 228 L932 202 L968 210 L1004 182 L1040 190 L1076 164 L1112 172 L1148 144 L1184 150 L1184 250 L824 250 Z" fill="url(#area)"/>
+  <path d="M824 236 L860 220 L896 228 L932 202 L968 210 L1004 182 L1040 190 L1076 164 L1112 172 L1148 144 L1184 150" fill="none" stroke="url(#line)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="1148" cy="144" r="5" fill="#67e8f9"/>
+  <circle cx="1148" cy="144" r="11" fill="#67e8f9" fill-opacity="0.18"/>
+  <line x1="824" y1="250" x2="1184" y2="250" stroke="#17304f"/>
+
+  <rect y="339" width="1280" height="1" fill="#122741"/>
+</svg>
