@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg?v=3" width="100%" alt="Adham Reda, data analyst and BI developer">
+  <img src="assets/header.svg" width="100%" alt="Adham Reda, data analyst and BI developer">
 </p>
 
 <h3 align="center">I build the pipeline, the model, and the dashboard on top of it.</h3>
