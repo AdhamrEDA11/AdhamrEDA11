@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Adham Reda, data analyst and BI developer">
+  <img src="assets/header-v2.svg" width="100%" alt="Adham Reda, data analyst and BI developer">
 </p>
 
 <p align="center">
