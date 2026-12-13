@@ -2,8 +2,6 @@
   <img src="assets/header.svg" width="100%" alt="Adham Reda, data analyst and BI developer">
 </p>
 
-<h3 align="center">I build the pipeline, the model, and the dashboard on top of it.</h3>
-
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-sql-server-dark.svg"><img src="assets/t-sql-server.svg" height="30" alt="SQL Server"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-tsql-dark.svg"><img src="assets/t-tsql.svg" height="30" alt="T-SQL"></picture>

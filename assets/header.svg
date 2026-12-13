@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Adham Reda, data analyst and BI developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
-      <stop offset="0" stop-color="#050a13"/>
-      <stop offset="0.55" stop-color="#07101d"/>
-      <stop offset="1" stop-color="#0a1a2e"/>
+      <stop offset="0" stop-color="#071527"/>
+      <stop offset="0.55" stop-color="#0a2038"/>
+      <stop offset="1" stop-color="#0f2f55"/>
     </linearGradient>
   </defs>
 
@@ -13,5 +13,5 @@
 
   <text x="640" y="203" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="500" letter-spacing="0.6" fill="#8ab4ff">Data Analyst &#124; BI Developer &#124; Freelance Consultant</text>
 
-  <text x="640" y="247" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#93a7c4">Turning messy data into numbers a business can act on.</text>
+  <text x="640" y="247" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#93a7c4">From raw data to numbers a business can act on.</text>
 </svg>
