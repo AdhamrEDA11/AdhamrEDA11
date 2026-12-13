@@ -5,7 +5,7 @@
 <h3 align="center">I build the pipeline, the model, and the dashboard on top of it.</h3>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack.svg" width="705" alt="SQL Server, T-SQL, Python, pandas, Power BI, DAX, Excel, GitHub Actions"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-row-dark.svg"><img src="assets/stack-row.svg" width="705" alt="SQL Server, T-SQL, Python, pandas, Power BI, DAX, Excel, GitHub Actions"></picture>
 </p>
 
 ## About Me
