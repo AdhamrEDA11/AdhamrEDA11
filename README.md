@@ -5,7 +5,14 @@
 <h3 align="center">I build the pipeline, the model, and the dashboard on top of it.</h3>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-row-dark.svg"><img src="assets/stack-row.svg" width="705" alt="SQL Server, T-SQL, Python, pandas, Power BI, DAX, Excel, GitHub Actions"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-sql-server-dark.svg"><img src="assets/t-sql-server.svg" height="30" alt="SQL Server"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-tsql-dark.svg"><img src="assets/t-tsql.svg" height="30" alt="T-SQL"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-python-dark.svg"><img src="assets/t-python.svg" height="30" alt="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-pandas-dark.svg"><img src="assets/t-pandas.svg" height="30" alt="pandas"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-powerbi-dark.svg"><img src="assets/t-powerbi.svg" height="30" alt="Power BI"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-dax-dark.svg"><img src="assets/t-dax.svg" height="30" alt="DAX"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-excel-dark.svg"><img src="assets/t-excel.svg" height="30" alt="Excel"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-actions-dark.svg"><img src="assets/t-actions.svg" height="30" alt="GitHub Actions"></picture>
 </p>
 
 ## About Me
