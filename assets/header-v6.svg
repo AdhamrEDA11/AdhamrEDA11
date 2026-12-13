@@ -53,8 +53,8 @@
     <path d="M-120 300 C 260 244, 520 344, 800 268 S 1200 190, 1400 236 L 1400 400 L -120 400 Z" fill="url(#sweep)" filter="url(#soft)"/>
   </g>
 
-  <rect x="16" y="16" width="1248" height="328" rx="18" fill="none" stroke="url(#edge)" stroke-width="2.6" filter="url(#glow)" opacity="0.28"/>
-  <rect x="16" y="16" width="1248" height="328" rx="18" fill="none" stroke="url(#edge)" stroke-width="1.4" opacity="0.55"/>
+  <rect x="16" y="16" width="1248" height="328" rx="18" fill="none" stroke="url(#edge)" stroke-width="2.8" filter="url(#glow)" opacity="0.34"/>
+  <rect x="16" y="16" width="1248" height="328" rx="18" fill="none" stroke="url(#edge)" stroke-width="1.5" opacity="0.72"/>
   <rect x="17.6" y="17.6" width="1244.8" height="324.8" rx="16.6" fill="none" stroke="#cfe3ff" stroke-width="1" opacity="0.10"/>
 
 
