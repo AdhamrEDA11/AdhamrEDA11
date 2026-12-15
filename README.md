@@ -10,6 +10,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-powerbi-dark.svg"><img src="assets/t-powerbi.svg" height="30" alt="Power BI"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-dax-dark.svg"><img src="assets/t-dax.svg" height="30" alt="DAX"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-excel-dark.svg"><img src="assets/t-excel.svg" height="30" alt="Excel"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-looker-dark.svg"><img src="assets/t-looker.svg" height="30" alt="Looker"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-actions-dark.svg"><img src="assets/t-actions.svg" height="30" alt="GitHub Actions"></picture>
 </p>
 
@@ -22,7 +23,7 @@
   "role":     "Data Analyst",
   "location": "Mansoura, Egypt",
   "focus":    "SQL Server models, Power BI reports, and the automation around them",
-  "stack":    ["SQL Server", "T-SQL", "Python", "pandas", "Power BI", "DAX", "Excel"],
+  "stack":    ["SQL Server", "T-SQL", "Python", "pandas", "Power BI", "DAX", "Excel", "Looker"],
   "now":      "shipping the Skills Gap pipeline daily; next is the Power BI model on it",
   "open_to":  "data analyst work and freelance dashboard builds"
 }
@@ -92,6 +93,6 @@ Open to data analyst work and freelance dashboard builds.
 
 **Warehouse and model** · SQL Server, T-SQL, star schemas, Power Query. Raw files turned into tables that hold up to a question.
 
-**Reporting** · Power BI, DAX, Excel. Reports a manager can read once and decide with.
+**Reporting** · Power BI, DAX, Excel, Looker. Reports a manager can read once and decide with.
 
 **Automation** · GitHub Actions, Python, Jupyter, Streamlit. A pipeline that runs on a schedule and checks itself before it publishes.
