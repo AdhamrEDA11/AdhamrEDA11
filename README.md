@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-v7.svg" width="100%" alt="Adham Reda, data analyst and BI developer">
+  <img src="assets/header-v8.svg" width="100%" alt="Adham Reda, data analyst and BI developer">
 </p>
 
 <p align="center">
@@ -44,7 +44,6 @@
   <a href="https://adham-reda77.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-portfolio-dark.svg"><img src="assets/f-portfolio.svg" height="34" alt="Portfolio"></picture></a>
   <a href="https://www.linkedin.com/in/adham-reda77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-linkedin-dark.svg"><img src="assets/f-linkedin.svg" height="34" alt="LinkedIn"></picture></a>
   <a href="https://github.com/AdhamrEDA11"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-github-dark.svg"><img src="assets/f-github.svg" height="34" alt="GitHub"></picture></a>
-  <a href="mailto:adhashmax@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-mail-dark.svg"><img src="assets/f-mail.svg" height="34" alt="Email"></picture></a>
 </p>
 
 | Selected work |
