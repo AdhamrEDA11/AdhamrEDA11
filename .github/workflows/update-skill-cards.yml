@@ -1,0 +1,47 @@
+name: update-skill-cards
+
+# Keeps the numbers on the Skills Gap card equal to the last published run.
+#
+# This workflow is self-contained: it reads one published file over HTTPS and
+# writes to this repository only. It never touches the Skills Gap repository or
+# its pipeline, so a failure here cannot affect that project, and a failure in
+# that project cannot break this profile: the script exits 0 and changes
+# nothing when the numbers cannot be read.
+
+on:
+  schedule:
+    # The Skills Gap daily run publishes around 09:00 UTC; this reads it after.
+    - cron: "40 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-skill-cards
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out the profile
+        uses: actions/checkout@v4
+
+      - name: Read the published numbers and redraw the card
+        env:
+          SOURCE_URL: https://raw.githubusercontent.com/AdhamrEDA11/skills-gap-courses-vs-jobs/main/data/history/run_manifest.json
+        run: python3 scripts/render_skill_cards.py
+
+      - name: Commit only when the numbers changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- README.md assets/s-skills-gap.svg assets/s-skills-gap-dark.svg; then
+            echo "The card already carries the current numbers; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/s-skills-gap.svg assets/s-skills-gap-dark.svg
+          git commit -m "Update the Skills Gap card from the published run manifest"
+          git push

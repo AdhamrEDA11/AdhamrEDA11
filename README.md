@@ -24,7 +24,7 @@
   "location": "Mansoura, Egypt",
   "focus":    "SQL Server models, Power BI reports, and the automation around them",
   "stack":    ["SQL Server", "T-SQL", "Python", "pandas", "Power BI", "DAX", "Excel", "Looker"],
-  "now":      "shipping the Skills Gap pipeline daily; next is the Power BI model on it",
+  "now":      "shipping the Skills Gap pipeline daily; the Power BI model on it is written, the report build is next",
   "open_to":  "data analyst work and freelance dashboard builds"
 }
 ```
@@ -49,13 +49,15 @@
   <a href="mailto:adhashmax@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/f-mail-dark.svg"><img src="assets/f-mail.svg" height="34" alt="Email"></picture></a>
 </p>
 
+<!-- skillgap:start -->
 | Selected work |
 | --- |
+| [**Skills Gap: courses vs jobs**](https://github.com/AdhamrEDA11/skills-gap-courses-vs-jobs)<br>Twelve live job and course sources pulled every day into a SQL Server warehouse, published as a site that checks itself before it deploys.<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/s-skills-gap-dark.svg"><img src="assets/s-skills-gap.svg" height="38" alt="24,261 job postings as of 9 December 2026, 181 skills tracked, 14 role families"></picture><br>`SQL Server · T-SQL · Python · pandas · Jupyter · Power BI · DAX · star schema · GitHub Actions`<br>[Read the case study →](https://github.com/AdhamrEDA11/skills-gap-courses-vs-jobs) |
 | [**Rail Intelligence: UK ticket journeys**](https://github.com/AdhamrEDA11/uk-rail-intelligence-analytics)<br>Four months of UK ticket sales cleaned, modelled and forecast, behind a pipeline that rebuilds, verifies and republishes the data every day.<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/s-rail-dark.svg"><img src="assets/s-rail.svg" height="38" alt="31,653 ticket journeys, £741,921 revenue modelled, 8,094 tickets forecast for May 2024"></picture><br>`SQL Server · Python · Power BI · DAX · GitHub Actions`<br>[Read the case study →](https://github.com/AdhamrEDA11/uk-rail-intelligence-analytics) |
-| [**Skills Gap: courses vs jobs**](https://github.com/AdhamrEDA11/skills-gap-courses-vs-jobs)<br>Twelve live job and course sources pulled every day into a SQL Server warehouse, published as a site that checks itself before it deploys.<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/s-skills-gap-dark.svg"><img src="assets/s-skills-gap.svg" height="38" alt="24,261 job postings as of 9 December 2026, 181 skills tracked, 14 role families"></picture><br>`SQL Server · T-SQL · Python · GitHub Actions`<br>[Read the case study →](https://github.com/AdhamrEDA11/skills-gap-courses-vs-jobs) |
 | [**AgriTech: Egypt's agriculture, 2000-2024**](https://github.com/AdhamrEDA11/agritech-egypt-agriculture)<br>Three public sources reconciled into one model of Egyptian agriculture, then a dashboard that answers what moved and by how much.<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/s-agritech-dark.svg"><img src="assets/s-agritech.svg" height="38" alt="13 source files, 9 tables in a star schema, 51.8% crop production rise"></picture><br>`SQL Server · Power BI · DAX · Power Query`<br>[Read the case study →](https://github.com/AdhamrEDA11/agritech-egypt-agriculture) |
 | [**Sales analytics, end to end**](https://github.com/AdhamrEDA11/sales-analytics-powerbi-dashboard)<br>A sales extract cleaned, modelled and turned into a five-page report a manager can open on Monday and decide with.<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/s-sales-dark.svg"><img src="assets/s-sales.svg" height="38" alt="1,465 orders, $30.09M sales, 5 report pages"></picture><br>`Power BI · DAX · star schema · Excel`<br>[Read the case study →](https://github.com/AdhamrEDA11/sales-analytics-powerbi-dashboard) |
 | [**Blinkit business analytics**](https://github.com/AdhamrEDA11/blinkit-quick-commerce-analytics)<br>A quick-commerce dataset modelled into a warehouse and reported across revenue, orders and delivery performance.<br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/s-blinkit-dark.svg"><img src="assets/s-blinkit.svg" height="38" alt="12 SQL Server tables, 50K orders, 232M revenue modelled"></picture><br>`SQL Server · T-SQL · Power BI`<br>[Read the case study →](https://adham-reda77.vercel.app/projects/blinkit-business-analytics-dashboard) |
+<!-- skillgap:end -->
 
 **Also:** [Space tourism bookings](https://github.com/AdhamrEDA11/space-tourism-bookings) (9.02K bookings cleaned in Streamlit, then modelled in Power BI) · [Superstore sales analysis](https://github.com/AdhamrEDA11/superstore-python-sales-pipeline) (an object-oriented Python pipeline over 9,994 records) · [Central Superstore warehouse](https://github.com/AdhamrEDA11/central-superstore-sql-warehouse) (star schema, KPI views and stored procedures in SQL Server).
 
@@ -65,7 +67,7 @@
 
 **Data engineering and pipelines**
 
-- [**skills-gap-courses-vs-jobs**](https://github.com/AdhamrEDA11/skills-gap-courses-vs-jobs) · What the job market asks for against what free courses teach: a daily pipeline into a SQL Server warehouse, 12 marts, and a site that checks itself before it publishes. `Python · SQL Server · T-SQL · GitHub Actions`
+- [**skills-gap-courses-vs-jobs**](https://github.com/AdhamrEDA11/skills-gap-courses-vs-jobs) · What the job market asks for against what free courses teach: a daily pipeline into a SQL Server warehouse, 16 marts, and a site that checks itself before it publishes. `Python · SQL Server · T-SQL · GitHub Actions`
 - [**superstore-python-sales-pipeline**](https://github.com/AdhamrEDA11/superstore-python-sales-pipeline) · An object-oriented Python pipeline over 9,994 retail records: cleaning, feature engineering, analysis and a twelve-page case study. `Python · pandas · Jupyter`
 
 **SQL Server warehouses**
